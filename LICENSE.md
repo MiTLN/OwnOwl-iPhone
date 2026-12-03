@@ -1,92 +1,75 @@
-OwnOwl - Evaluation & Testing License
-Version 1.0 - 2026
+Required Notice: Copyright (c) 2026 Mihhail (https://github.com/MiTLN)
 
-Copyright (c) 2026 Mihhail (github.com/MiTLN). All rights reserved.
-("the App" = the OwnOwl iOS application and its compiled builds distributed in
-this repository; "the Author" = the copyright holder named above.)
+# PolyForm Noncommercial License 1.0.0
 
-IMPORTANT - READ BEFORE INSTALLING OR USING THE APP.
-By downloading, installing, running, or otherwise using the App you agree to
-this License. If you do not agree, do not install or use the App.
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
 
-1. WHAT THIS IS
-   The App is provided free of charge for personal evaluation and testing only.
-   This is a pre-release test build. It is time-limited and will stop working
-   after a built-in expiry date (see Section 6).
+## Acceptance
 
-2. LICENSE GRANTED
-   The Author grants you a personal, non-exclusive, non-transferable, revocable,
-   royalty-free license to install and run the App on devices you own or control,
-   for the sole purpose of evaluating and testing it and giving feedback to the
-   Author. No other rights are granted.
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
 
-3. WHAT YOU MAY NOT DO
-   You may not, in whole or in part:
-   a) use the App, or anything derived from it, for any commercial purpose, or in
-      any product, service, or work made available to others;
-   b) sell, rent, lease, sublicense, distribute, publish, or otherwise make the
-      App available to any third party. You may share a link to the Author's own
-      official release instead of distributing the files yourself;
-   c) reverse engineer, decompile, disassemble, or otherwise attempt to derive
-      the source code, algorithms, data formats, or internal design of the App or
-      of its inference engine, except to the limited extent this prohibition is
-      forbidden by applicable law (for example, interoperability rights that
-      cannot be excluded under European Union law);
-   d) remove, disable, bypass, or tamper with the expiry mechanism, the
-      authorship signature, or any technical protection in the App;
-   e) remove, alter, or obscure any copyright, authorship, or proprietary notice.
+## Copyright License
 
-4. OWNERSHIP
-   The App, its inference engine, its data formats, its design, and all
-   intellectual property rights in them remain the exclusive property of the
-   Author. This License transfers no ownership. The App embeds a cryptographic
-   authorship signature; its presence is evidence of the App's origin and does
-   not grant you any rights.
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to [Distribution License](#distribution-license) and make changes or new works based on the software according to [Changes and New Works License](#changes-and-new-works-license).
 
-5. FEEDBACK
-   If you send the Author feedback, bug reports, or suggestions, the Author may
-   use them freely, without restriction or obligation to you. You are welcome to
-   publish your own measurements, benchmarks, and reviews of the App, with
-   attribution to the Author.
+## Distribution License
 
-6. TIME LIMIT
-   This test build contains a built-in expiry date. On or after that date the
-   App will refuse to run and will display a notice. This is by design. It does
-   not delete, transmit, or damage any of your data. Your on-device chats remain
-   on your device.
+The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by [Changes and New Works License](#changes-and-new-works-license).
 
-7. THIRD-PARTY AND MODEL COMPONENTS
-   The App uses third-party open-source software and downloads third-party AI
-   models, each under its own license. See THIRD-PARTY-NOTICES.md. Those licenses
-   govern those components; this License governs only the Author's own work (the
-   App and its engine).
+## Notices
 
-8. NO WARRANTY
-   THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
-   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-   PARTICULAR PURPOSE, AND NON-INFRINGEMENT. The App runs an AI language model on
-   your device; its output may be inaccurate, offensive, or otherwise unsuitable,
-   and sustained use may heat the device. You use the App at your own risk.
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.  For example:
 
-9. LIMITATION OF LIABILITY
-   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE FOR ANY
-   DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES
-   ARISING OUT OF OR IN CONNECTION WITH THE APP OR THIS LICENSE.
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
 
-10. TERMINATION
-    This License and the rights granted under it apply only while the App is in
-    testing and end automatically if you breach any term, or when the Author
-    withdraws the test. On termination you must stop using and delete the App.
+## Changes and New Works License
 
-11. COMMERCIAL USE
-    Any use beyond personal evaluation and testing - including any commercial or
-    production use, redistribution, or licensing of the engine - requires a
-    separate written agreement with the Author. Contact: tarassenkov@gmail.com
+The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
 
-12. GOVERNING LAW
-    This License is governed by the laws of the Author's place of residence,
-    without regard to conflict-of-laws rules, unless mandatory local law of the
-    user provides otherwise.
+## Patent License
 
-This is a plain-language license prepared without a lawyer. For commercial
-distribution, have it reviewed by an intellectual-property lawyer.
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.
+
+**You** refers to the individual or entity agreeing to these terms.
+
+**Your company** is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.  **Control** means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the software under these terms.
+
+**Use** means anything you do with the software requiring one of your licenses.

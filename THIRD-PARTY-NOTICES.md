@@ -2,8 +2,8 @@
 
 OwnOwl is built with the open-source components below and downloads the AI models
 below. Each is the property of its authors and is used under its own license.
-OwnOwl's own code and inference engine are **not** open source and are covered by
-[LICENSE.md](LICENSE.md).
+OwnOwl's own code and inference engine are source-available (free for non-commercial
+use, paid for business) and covered by [LICENSE.md](LICENSE.md).
 
 ## Software libraries
 

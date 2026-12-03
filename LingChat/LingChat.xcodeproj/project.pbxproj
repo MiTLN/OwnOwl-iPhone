@@ -1,0 +1,82 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		B10000000000000000000001 /* LingChat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LingChat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000002 /* LingChat */ = {isa = PBXFileSystemSynchronizedRootGroup; path = LingChat; sourceTree = "<group>"; };
+		B10000000000000000000003 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (B10000000000000000000031, B10000000000000000000032, B10000000000000000000033, B10000000000000000000034); runOnlyForDeploymentPostprocessing = 0; };
+		B10000000000000000000031 = {isa = PBXBuildFile; productRef = B10000000000000000000041; };
+		B10000000000000000000032 = {isa = PBXBuildFile; productRef = B10000000000000000000042; };
+		B10000000000000000000033 = {isa = PBXBuildFile; productRef = B10000000000000000000043; };
+		B10000000000000000000034 = {isa = PBXBuildFile; productRef = B10000000000000000000044; };
+		B10000000000000000000004 = {isa = PBXGroup; children = (B10000000000000000000002, B10000000000000000000005); sourceTree = "<group>"; };
+		B10000000000000000000005 /* Products */ = {isa = PBXGroup; children = (B10000000000000000000001); name = Products; sourceTree = "<group>"; };
+		B10000000000000000000006 /* LingChat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10000000000000000000010;
+			buildPhases = (B10000000000000000000007, B10000000000000000000003, B10000000000000000000008);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (B10000000000000000000002);
+			name = LingChat;
+			packageProductDependencies = (B10000000000000000000041, B10000000000000000000042, B10000000000000000000043, B10000000000000000000044);
+			productName = LingChat;
+			productReference = B10000000000000000000001;
+			productType = "com.apple.product-type.application";
+		};
+		B10000000000000000000009 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2700; LastUpgradeCheck = 2700; };
+			buildConfigurationList = B10000000000000000000013;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = B10000000000000000000004;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (B10000000000000000000051, B10000000000000000000052, B10000000000000000000053);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B10000000000000000000005;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (B10000000000000000000006);
+		};
+		B10000000000000000000008 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B10000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		B10000000000000000000051 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/ml-explore/mlx-swift-lm"; requirement = {kind = exactVersion; version = 3.32.3; }; };
+		B10000000000000000000052 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/ml-explore/mlx-swift"; requirement = {kind = upToNextMinorVersion; minimumVersion = 0.32.3; }; };
+		B10000000000000000000053 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/huggingface/swift-transformers"; requirement = {kind = exactVersion; version = 1.3.5; }; };
+		B10000000000000000000041 = {isa = XCSwiftPackageProductDependency; package = B10000000000000000000051; productName = MLXLMCommon; };
+		B10000000000000000000042 = {isa = XCSwiftPackageProductDependency; package = B10000000000000000000052; productName = MLX; };
+		B10000000000000000000043 = {isa = XCSwiftPackageProductDependency; package = B10000000000000000000052; productName = MLXNN; };
+		B10000000000000000000044 = {isa = XCSwiftPackageProductDependency; package = B10000000000000000000053; productName = Tokenizers; };
+		B10000000000000000000011 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo so OwnOwl can read its text on your device"; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Pick an image so OwnOwl can read its text on your device"; INFOPLIST_KEY_NSMicrophoneUsageDescription = "Dictate your message; speech is recognized on your device"; INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Turn your voice into text on your device";
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = "OwnOwl"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = "local.moebench.LingChat"; PRODUCT_NAME = "$(TARGET_NAME)";
+			SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1;
+			SWIFT_OBJC_BRIDGING_HEADER = "LingChat/LingChat-Bridging-Header.h"; CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+			SWIFT_OPTIMIZATION_LEVEL = "-O"; GCC_OPTIMIZATION_LEVEL = 3;
+		}; name = Debug; };
+		B10000000000000000000012 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo so OwnOwl can read its text on your device"; INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Pick an image so OwnOwl can read its text on your device"; INFOPLIST_KEY_NSMicrophoneUsageDescription = "Dictate your message; speech is recognized on your device"; INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Turn your voice into text on your device";
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = "OwnOwl"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = "local.moebench.LingChat"; PRODUCT_NAME = "$(TARGET_NAME)";
+			SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1;
+			SWIFT_OBJC_BRIDGING_HEADER = "LingChat/LingChat-Bridging-Header.h"; CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+		}; name = Release; };
+		B10000000000000000000014 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; }; name = Debug; };
+		B10000000000000000000015 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; VALIDATE_PRODUCT = YES; }; name = Release; };
+		B10000000000000000000010 = {isa = XCConfigurationList; buildConfigurations = (B10000000000000000000011, B10000000000000000000012); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		B10000000000000000000013 = {isa = XCConfigurationList; buildConfigurations = (B10000000000000000000014, B10000000000000000000015); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = B10000000000000000000009;
+}

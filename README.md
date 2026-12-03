@@ -7,10 +7,10 @@ used for chatting, and your conversations never leave your device. It speaks
 several languages, remembers facts about you only when you confirm them, and
 chats in a familiar messenger-style interface.
 
-> **This is a time-limited TEST build for evaluation only.** It stops working
-> after a built-in expiry date. Please read [LICENSE.md](LICENSE.md) before you
-> install it. For evaluation and testing only - no commercial use, no
-> redistribution.
+> **Free for personal and other non-commercial use. Businesses need a paid
+> license.** The full source code is here under the PolyForm Noncommercial
+> License - see [LICENSE.md](LICENSE.md) and [COMMERCIAL.md](COMMERCIAL.md).
+> There is no expiry date: builds run indefinitely.
 
 ---
 
@@ -134,14 +134,25 @@ especially welcome.
 
 ---
 
-## License & ownership
+## Build from source
 
-OwnOwl's app and its on-device inference engine are proprietary and **not** open
-source. This repository distributes a **test build for evaluation only**; see
-[LICENSE.md](LICENSE.md). Third-party libraries and the AI models have their own
-licenses - see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+1. Open `LingChat/LingChat.xcodeproj` in Xcode 16 or newer (iOS 17+ target).
+2. Select your own team under *Signing & Capabilities* and a connected iPhone
+   (6 GB RAM or more), then run. Swift packages (MLX) are fetched automatically.
+3. `FlashBench/` is a small storage benchmark app; `tools/` has the scripts that
+   prepare model files for the phone.
 
-Each test build carries a cryptographic authorship signature and a built-in
-expiry, which are part of the App's protection and identify its origin.
+The same engine for Mac, with an OpenAI-compatible server, is at
+https://github.com/MiTLN/OwnOwl-Mac
 
-© 2026 Mihhail (github.com/MiTLN).
+---
+
+## License
+
+The source code is **source-available**: free for non-commercial use under the
+[PolyForm Noncommercial License 1.0.0](LICENSE.md). Any business or commercial
+use needs a paid license - see [COMMERCIAL.md](COMMERCIAL.md). Third-party
+libraries and the AI models have their own licenses - see
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+(c) 2026 Mihhail (github.com/MiTLN).
